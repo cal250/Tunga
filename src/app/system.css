@@ -1,0 +1,58 @@
+.ds { padding-block: 2.5rem 6rem; }
+.ds > header { display: grid; gap: 1rem; justify-items: start; }
+.ds > header h1 { margin-top: 1.5rem; font-size: clamp(2.75rem, 6vw, 4.5rem); line-height: 1; letter-spacing: -0.04em; }
+.ds p { max-width: 62ch; }
+.ds > section { margin-top: 4.5rem; }
+.ds > section > h2 { margin-bottom: 1rem; }
+.ds code { color: var(--ink-soft); font-size: 0.875rem; }
+.ds-flow { margin-top: 1.5rem; }
+.ds-flow ol { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; padding: 0; list-style: none; counter-reset: step; }
+.ds-flow li { counter-increment: step; padding: 0.625rem 1rem; border-radius: 8px; background: var(--blue-100); color: var(--navy-900); font-size: 1rem; }
+.ds-flow li::before { content: counter(step) '  '; color: var(--blue-700); font-weight: 600; white-space: pre; }
+.ds-colors { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1.5rem 1rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+.ds-colors li { display: grid; font-size: 1rem; line-height: 1.45; }
+.ds-colors i { height: 5rem; margin-bottom: 0.5rem; border-radius: 12px; box-shadow: inset 0 0 0 1px rgb(10 37 73 / 0.12); }
+.ds-colors small { color: var(--ink-soft); }
+.ds .phone { width: auto; height: auto; overflow: visible; border-radius: 0; background: none; }
+.ds-type > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem 0; border-bottom: 1px solid var(--blue-100); }
+.phone-h1 { font: 600 1.875rem/1.14 var(--font-display); letter-spacing: -0.03em; color: var(--navy-900); } .phone-h2 { font: 600 1.1875rem/1.3 var(--font-display); color: var(--navy-900); } .phone-small { font-size: 0.875rem; color: var(--ink-soft); }
+.ds-item { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24.5rem); gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: start; padding: 2.25rem 0; border-bottom: 1px solid var(--silver); }
+.ds-text p { margin: 0.375rem 0 1rem; }
+.ds-text dl { display: grid; grid-template-columns: 5rem 1fr; gap: 0.25rem 0.75rem; font-size: 1rem; }
+.ds-text dt { color: var(--ink-soft); }
+.ds .ds-demo { padding: 1.25rem; border-radius: 16px; background: #f3f5f9; }
+.ds .ds-demo.on-blue { background: linear-gradient(175deg, #1c68c0, #034ea2); padding: 0.5rem 0; }
+.ds-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
+.ds-row > svg:not(.avatar) { height: 5rem; } .ds-row > .avatar { width: 2.75rem; }
+.ds-big { font: 600 2.5rem/1 var(--font-display); color: var(--navy-900); }
+.ds-screen { position: relative; display: flex; height: 30rem; overflow: hidden; border-radius: 20px; background: var(--blue-700); }
+.ds-hill { height: 14rem; overflow: hidden; border-radius: 12px; } .ds-hill svg { height: 100%; }
+.ds-band { position: relative; height: 6rem; overflow: hidden; border-radius: 12px; background: var(--blue-300); } .ds-band .pattern-hill { height: 90%; }
+.ds-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; } .ds-photos span { height: 6rem; overflow: hidden; border-radius: 8px; }
+.ds-rules { display: grid; gap: 0.5rem; padding-left: 1.25rem; }
+.ds .rows { max-width: 36rem; }
+@media (max-width: 800px) { .ds-item { grid-template-columns: minmax(0, 1fr); } }
+
+/* Handoff */
+.ds-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.ds-nav a { padding: 0.625rem 1.125rem; border-radius: 10px; background: var(--blue-100); color: var(--blue-700); font-size: 1rem; font-weight: 600; text-decoration: none; }
+.ds-nav a:hover { background: var(--blue-700); color: var(--white); }
+.ds-text dl > div { display: contents; }
+.ds-text dl { grid-template-columns: 7rem 1fr; }
+.ds-group { margin-top: 2rem; }
+.ds-table { margin-top: 1.25rem; overflow-x: auto; }
+.ds-group .ds-table { margin-top: 0.75rem; }
+.ds-table table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: 1rem; line-height: 1.5; }
+.ds-table :is(th, td) { padding: 0.875rem 1.5rem 0.875rem 0; border-bottom: 1px solid var(--silver); font-weight: 400; text-align: left; vertical-align: top; }
+.ds-table thead th { padding-block: 0.5rem; color: var(--ink-soft); font-size: 0.9375rem; }
+.ds-table tbody th { width: 25%; min-width: 10rem; color: var(--navy-900); font-weight: 600; }
+.ds-table a { color: var(--blue-700); text-underline-offset: 3px; }
+.ds-steps { display: grid; gap: 0.5rem; margin-top: 0.75rem; padding-left: 1.5rem; }
+.ds-steps li::marker { color: var(--blue-700); font-weight: 600; }
+.ds-files { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 1rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+.ds-files :is(a, button) { display: grid; gap: 0.5rem; width: 100%; padding: 0; border: 0; background: none; color: var(--blue-700); font-size: 1rem; line-height: 1.4; text-align: left; text-underline-offset: 3px; text-decoration: underline; }
+.ds-files span { display: grid; place-items: center; height: 8rem; border: 2px solid transparent; border-radius: 16px; background: #f3f5f9; color: var(--navy-900); font: 600 1.75rem/1 var(--font-display); }
+.ds-files .is-dark { background: var(--navy-900); } .ds-files :is(a, button):hover span { border-color: var(--blue-700); }
+.ds-files img { max-width: 7.5rem; max-height: 5.5rem; }
+.ds-hand ~ section:not(#downloads) { margin-top: 3.5rem; }
+.ds-hand ~ section:not(#downloads) > h2 { margin-bottom: 0.375rem; font-size: 1.875rem; letter-spacing: -0.02em; }

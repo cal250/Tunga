@@ -1,0 +1,14 @@
+Tunga for Bank of Kigali: Figma files
+
+1. Open your Figma file and make three pages: Design system, App, Landing page.
+2. Open the matching folder, select all the files, and drag them onto that page.
+3. With everything still selected, use Tidy up (Ctrl + Alt + Shift + T) to line them up.
+   On the App page the numbers show the order a player sees the screens.
+
+Text, shapes and colors are editable, and layers are named.
+Fonts are Outfit and Figtree. Both are free Google fonts.
+
+To make a reusable component: open "Component ..." on the Design system page, select one
+version (for example Variant 1), and press Ctrl + Alt + K.
+
+To make it clickable: open the Prototype tab, and drag from a button to the next screen.

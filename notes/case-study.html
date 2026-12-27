@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tunga is a concept game that teaches saving, investing and borrowing through Rwandan culture." />
+    <meta name="theme-color" content="#034EA2" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 48'%3E%3Cpath d='M20 1C32 8 38 16 38 24S32 40 20 47C8 40 2 32 2 24S8 8 20 1Z' fill='%23034EA2'/%3E%3Cpath d='M10 24 20 13l10 11-10 11Z' fill='%23F2B145'/%3E%3C/svg%3E" />
+    <title>Tunga | Case study</title>
+  </head>
+  <body><main class="case">
+    <header>
+      <a class="logo" href="/">Tunga</a>
+      <h1>Teaching money by letting people practise it</h1>
+      <p>A concept for the BK Digital Banking product design exercise: a game that takes a player from a first savings goal to a real deposit.</p>
+      <p><a href="/app.html">Play the prototype</a> <a href="/screens.html">See every screen</a></p>
+    </header>
+    <section><h2>The problem</h2><p>Saving, borrowing and investing are hard to learn, because the first try usually involves real money. Tunga gives people somewhere to make those decisions safely, see what happens, and try again.</p><p>I designed for someone aged 18 to 30 with a first income, a mid-range Android phone and little investing experience. This is an assumption. The brief doesn’t name a target user, and I haven’t tested it with real people.</p></section>
+    <section><h2>One loop, three levels</h2><p>Every level repeats the same loop with higher stakes: set a goal, learn, earn, decide, then live with the result.</p>
+      <table><thead><tr><th>Level</th><th>What the player learns</th><th>Key decision</th></tr></thead><tbody><tr><td>1. Beginner</td><td>Saving towards a goal</td><td>Buy now, or save for a better tier?</td></tr><tr><td>2. Intermediate</td><td>Return, debt and risk</td><td>Earn the rest, or borrow it?</td></tr><tr><td>3. Advanced</td><td>Turning progress into real value</td><td>Keep the medal, or deposit it?</td></tr></tbody></table></section>
+    <section><h2>Decisions worth explaining</h2>
+      <h3>The loan screen leads with its cost</h3><p>The headline is what the loan costs, not how much you can get. It then compares the monthly payment with the asset’s expected income, and warns the player when the rent won’t cover it. <a href="/app.html?screen=loan">Open the loan screen</a></p>
+      <h3>Mistakes cost something, but never end the game</h3><p>A low quiz score still earns coins, and every answer is explained. A missed payment adds a 5% fee that the player can recover from. Automated tests confirm that every asset, loan length and rental plan can reach Level 3.</p>
+      <h3>A falling market is a lesson, not a punishment</h3><p>Players can learn, hold or sell. The screen explains that a lower price only becomes a loss when you sell. <a href="/app.html?screen=market">Open the market screen</a></p>
+      <h3>Linking an account says what Tunga can’t do</h3><p>Approval happens in the BK App, and Tunga never asks for a PIN. The screen lists what is shared and what isn’t. <a href="/app.html?screen=link">Open the link screen</a></p></section>
+    <section><h2>Keeping players motivated</h2><ul><li><b>Their own pace:</b> each player chooses a goal of one, two or three quizzes a day, and the home screen encourages them towards it.</li><li><b>Praise for good habits:</b> nine badges reward saving, repaying a loan and staying calm when prices fall, as well as right answers.</li><li><b>No shame:</b> a low score still earns coins and a kind word. A missed day restarts the streak, but badges and coins are never taken away.</li><li><b>Their own style:</b> players can change their avatar, their hills, the text size, sounds, vibration and confetti.</li></ul><p><a href="/app.html?screen=cheer">See a congratulation</a> <a href="/app.html?screen=settings">Open the settings</a></p></section>
+    <section><h2>Rwandan culture as part of the rules</h2><ul><li><b>Imihigo:</b> a savings goal is a pledge the player signs.</li><li><b>Hills:</b> each asset appears on the player’s own hills, so progress is a place and not just a number.</li><li><b>Imigongo:</b> geometric bands follow the slope of every hill.</li><li><b>Shields:</b> one shape is used for tiers, medals and badges.</li><li><b>Procession:</b> the leaderboard is led by its three strongest players.</li></ul><p>The badge names, Kinyarwanda wording and patterns still need review by a cultural adviser.</p></section>
+    <section><h2>Staying close to BK</h2><p>Colors were sampled from bk.rw. Outfit and Figtree stand in for BK’s commercial fonts, Bicyclette and Sofia Pro. Scenes above a white sheet, 8px corners and clear blue actions follow BK’s own product images.</p><p>Real photos show the things a player can save for or buy, so the choices feel real. The player’s own hills stay drawn, because they change with every asset. The home is still a drawing until there is a suitable photo of a Rwandan family home. <a href="/#credits">See the photo credits</a></p></section>
+    <section><h2>Assumptions to settle with BK</h2><ul><li>Coin prices, rewards and loan rates are placeholders.</li><li>One coin equals one franc here, and only medals can become money. This caps what BK could owe.</li><li>I assumed ranks 1 to 3 win gold, 4 to 10 silver and 11 to 20 bronze.</li><li>Paying rewards needs legal and compliance review, along with checks against duplicate accounts.</li></ul></section>
+    <section><h2>What I’d do next</h2><ol><li>Test Level 1 and the loan screen with five to eight first-time earners.</li><li>Add Kinyarwanda and French versions.</li><li>Try it on low-cost phones with a slow connection.</li></ol><p>To judge success, I’d track how many players finish Level 1, whether they answer loan questions better over time, and how many start saving with BK.</p></section>
+  </main><script type="module" src="/src/case.ts"></script></body>
+</html>

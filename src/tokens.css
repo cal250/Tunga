@@ -1,0 +1,42 @@
+/* Design tokens. These names become Figma variables later. */
+:root {
+  /* Color: blues, ink and amber sampled from bk.rw */
+  --blue-700: #034ea2;
+  --blue-500: #1e6ac0;
+  --blue-300: #6fa8e6;
+  --blue-100: #e6eef6;
+  --blue-50: #eff4f9;
+  --navy-900: #0a2549;
+  --ink: #2a2f4e;
+  --ink-soft: #5b627a;
+  --amber-500: #f2b145;
+  --amber-700: #e39614;
+  --white: #ffffff;
+  --good: #17734a;
+  --bad: #a83a24;
+
+  /* Tiers */
+  --gold: #f2b145;
+  --silver: #c5d0e7;
+  --bronze: #c9824a;
+
+  /* Type: Outfit stands in for Bicyclette, Figtree for Sofia Pro */
+  --font-display: 'Outfit Variable', sans-serif;
+  --font-body: 'Figtree Variable', sans-serif;
+  --text-hero: clamp(2.9rem, 8vw, 6.75rem);
+  --text-h2: clamp(2rem, 4vw, 3.25rem);
+  --text-h3: 1.5rem;
+  --text-body: 1.125rem;
+  --text-small: 0.9375rem;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.8, 0, 0.15, 1);
+
+  /* Space and shape */
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --section: clamp(4.5rem, 9vw, 8rem);
+  --radius-control: 8px;
+  --radius-panel: 12px;
+  --radius-scene: clamp(16px, 2vw, 24px);
+}
